@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impressum – Micha Schneider</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* ── Page-specific styles for impressum.html ── */
+
+    /* Page Header */
+    .page-header {
+      background-color: var(--dark-brown);
+      color: var(--cream);
+      text-align: center;
+      padding: 5rem 1.5rem 4rem;
+    }
+    .page-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      margin: 0 0 1rem;
+      letter-spacing: 0.02em;
+    }
+    .page-header p {
+      font-family: 'Lato', sans-serif;
+      font-size: 1rem;
+      font-weight: 300;
+      opacity: 0.75;
+      margin: 0;
+      letter-spacing: 0.04em;
+    }
+
+    /* Content section */
+    .impressum-section {
+      background-color: var(--cream);
+      padding: 5rem 1.5rem 4rem;
+    }
+    .impressum-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 4px 24px rgba(44, 24, 16, 0.10);
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* Typography inside card */
+    .impressum-card h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.75rem;
+      color: var(--dark-brown);
+      margin: 0 0 1.5rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 2px solid #f0e4d8;
+    }
+    .impressum-card h2:not(:first-child) {
+      margin-top: 3rem;
+    }
+    .impressum-card h3 {
+      font-family: 'Lato', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--brown);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 1.75rem 0 0.5rem;
+    }
+    .impressum-card h3:first-of-type {
+      margin-top: 0;
+    }
+    .impressum-card p {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.97rem;
+      color: #4a3428;
+      line-height: 1.75;
+      margin: 0 0 0.35rem;
+    }
+
+    /* Placeholder styling */
+    .impressum-card p em {
+      color: #b08060;
+      font-style: normal;
+      background-color: #fff3e8;
+      padding: 0.1em 0.4em;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    /* Info box with orange left border */
+    .info-highlight {
+      background-color: #fff8f0;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.4rem;
+      margin: 1rem 0 0.5rem;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.93rem;
+      color: #5a3e2b;
+      line-height: 1.7;
+    }
+
+    /* Subsection spacing */
+    .impressum-subsection {
+      margin-bottom: 1.25rem;
+    }
+
+    /* Back button */
+    .back-button-wrap {
+      max-width: 860px;
+      margin: 2.5rem auto 0;
+      padding: 0 0 1rem;
+    }
+    .back-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--brown);
+      text-decoration: none;
+      padding: 0.6rem 1.25rem;
+      border: 2px solid var(--brown);
+      border-radius: 8px;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .back-button:hover {
+      background-color: var(--brown);
+      color: var(--cream);
+    }
+
+    /* Responsive */
+    @media (max-width: 700px) {
+      .impressum-card {
+        padding: 2rem 1.5rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .impressum-card {
+        padding: 1.5rem 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════ NAVIGATION ═══════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Micha Schneider</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Startseite</a></li>
+        <li><a href="musik.html" class="nav-link">Musik</a></li>
+        <li><a href="ueber-mich.html" class="nav-link">Über mich</a></li>
+        <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════ MAIN ═══════════════════════════════════ -->
+  <main>
+
+    <!-- SECTION 1: Page Header -->
+    <section class="page-header">
+      <h1>Impressum</h1>
+      <p>Angaben gemäß § 5 TMG</p>
+    </section>
+
+    <!-- SECTION 2: Impressum Content -->
+    <section class="impressum-section">
+      <div class="impressum-card">
+
+        <!-- ─── Angaben gemäß § 5 TMG ─── -->
+        <h2>Angaben gemäß § 5 TMG</h2>
+
+        <div class="impressum-subsection">
+          <h3>Verantwortlich für den Inhalt</h3>
+          <p>Michael Schneider</p>
+          <p><em>[ADRESSE EINFÜGEN]</em></p>
+          <p><em>[PLZ ORT EINFÜGEN]</em></p>
+          <p>Deutschland</p>
+        </div>
+
+        <div class="impressum-subsection">
+          <h3>Kontakt</h3>
+          <p>E-Mail: <em>[EMAIL EINFÜGEN]</em></p>
+          <p>Telefon: <em>[TELEFON EINFÜGEN]</em></p>
+        </div>
+
+        <div class="impressum-subsection">
+          <h3>Hinweis</h3>
+          <div class="info-highlight">
+            Diese Website wird von einer Privatperson betrieben. Es besteht kein Gewerbe. Die Website dient ausschließlich der Präsentation künstlerischer Inhalte.
+          </div>
+        </div>
+
+        <!-- ─── Haftungsausschluss ─── -->
+        <h2>Haftungsausschluss</h2>
+
+        <div class="impressum-subsection">
+          <h3>Haftung für Inhalte</h3>
+          <p>Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich.</p>
+        </div>
+
+        <div class="impressum-subsection">
+          <h3>Haftung für Links</h3>
+          <p>Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.</p>
+        </div>
+
+        <div class="impressum-subsection">
+          <h3>Urheberrecht</h3>
+          <p>Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Beiträge Dritter sind als solche gekennzeichnet. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers.</p>
+        </div>
+
+        <!-- ─── Datenschutz ─── -->
+        <h2>Datenschutz</h2>
+
+        <div class="impressum-subsection">
+          <p>Diese Website verwendet keine Cookies und erhebt keine personenbezogenen Daten, außer bei freiwilliger Kontaktaufnahme über das Kontaktformular. Eine Weitergabe an Dritte findet nicht statt.</p>
+          <p>Für Fragen zum Datenschutz wenden Sie sich bitte per E-Mail an: <em>[EMAIL EINFÜGEN]</em></p>
+        </div>
+
+      </div>
+
+      <!-- Back button -->
+      <div class="back-button-wrap">
+        <a href="index.html" class="back-button">← Zurück zur Startseite</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <div class="footer-top">
+        <p class="footer-name">Micha Schneider</p>
+        <p class="footer-motto">From a story comes a thought. From a thought comes a song.</p>
+      </div>
+
+      <div class="footer-social">
+        <a
+          href="https://open.spotify.com/intl-de/artist/2UbPof0MsP0etmqKWCcDwV"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-link"
+          aria-label="Spotify"
+        >🎵</a>
+        <a
+          href="https://instagram.com/micha_schneider1968/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-link"
+          aria-label="Instagram"
+        >📸</a>
+        <a
+          href="https://facebook.com/michael.schneider.5667/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-link"
+          aria-label="Facebook"
+        >👤</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Micha Schneider – Alle Rechte vorbehalten</p>
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="impressum.html">Impressum</a>
+          <a href="#">Datenschutz</a>
+        </nav>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════ JAVASCRIPT ═══════════════════════════════════ -->
+  <script>
+    // ── Hamburger toggle ──
+    const hamburger = document.getElementById('hamburger');
+    const navMenu   = document.getElementById('nav-menu');
+
+    hamburger.addEventListener('click', function () {
+      const isOpen = navMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen.toString());
+    });
+
+    // Close menu when a link is clicked (mobile UX)
+    navMenu.querySelectorAll('.nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ── Sticky nav shadow ──
+    const navbar = document.getElementById('navbar');
+
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 10) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    }, { passive: true });
+  </script>
+
+</body>
+</html>

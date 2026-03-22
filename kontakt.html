@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt – Micha Schneider</title>
+  <meta name="description" content="Schreib Micha Schneider – Musikerin aus der Eifel. Kontaktformular, Social Media und alle Wege, um in Verbindung zu treten." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* ── Page-specific styles for kontakt.html ── */
+
+    /* Page Header */
+    .page-header {
+      background-color: var(--dark-brown);
+      color: var(--cream);
+      text-align: center;
+      padding: 5rem 1.5rem 4rem;
+    }
+    .page-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      margin: 0 0 1rem;
+      letter-spacing: 0.02em;
+    }
+    .page-header .tagline {
+      font-family: 'Lato', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 300;
+      opacity: 0.85;
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Two-column contact layout */
+    .contact-section {
+      background-color: var(--cream);
+      padding: 5rem 1.5rem;
+    }
+    .contact-grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    /* Contact form card */
+    .form-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 2.5rem;
+      box-shadow: 0 4px 24px rgba(44, 24, 16, 0.10);
+    }
+    .form-card h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--dark-brown);
+      margin: 0 0 0.75rem;
+    }
+    .form-card > p {
+      font-family: 'Lato', sans-serif;
+      color: #5a3e2b;
+      line-height: 1.7;
+      margin: 0 0 2rem;
+    }
+
+    /* Form fields */
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    .form-group label {
+      display: block;
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--dark-brown);
+      margin-bottom: 0.4rem;
+      letter-spacing: 0.03em;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 0.75rem 1rem;
+      border: 2px solid #e2d5c8;
+      border-radius: 8px;
+      font-family: 'Lato', sans-serif;
+      font-size: 1rem;
+      color: var(--dark-brown);
+      background-color: #fffaf6;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      outline: none;
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: #b59e8d;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(232, 131, 74, 0.18);
+      background-color: #fff;
+    }
+    .form-group select {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238B5E3C' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      padding-right: 2.5rem;
+      cursor: pointer;
+    }
+    .form-group textarea {
+      resize: vertical;
+      min-height: 140px;
+      line-height: 1.6;
+    }
+
+    /* Submit button */
+    .btn-submit {
+      display: block;
+      width: 100%;
+      padding: 1rem;
+      background-color: var(--orange);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-family: 'Lato', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+      margin-top: 0.5rem;
+    }
+    .btn-submit:hover {
+      background-color: #d4703a;
+      transform: translateY(-1px);
+    }
+    .btn-submit:active {
+      transform: translateY(0);
+    }
+
+    /* Form footnotes */
+    .form-note-small {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.8rem;
+      color: #8a6f5e;
+      margin: 1rem 0 0;
+      line-height: 1.5;
+    }
+    .form-note-inactive {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      background-color: #fff8f0;
+      border: 1px solid #e8c9a8;
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      margin-top: 1.25rem;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.88rem;
+      color: #7a5034;
+      line-height: 1.6;
+    }
+    .form-note-inactive .note-icon {
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      margin-top: 0.05rem;
+    }
+
+    /* Right column */
+    .contact-right {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .contact-right h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: var(--dark-brown);
+      margin: 0 0 0.25rem;
+    }
+
+    /* Social buttons */
+    .social-btn {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      width: 100%;
+      padding: 1rem 1.4rem;
+      border-radius: 10px;
+      text-decoration: none;
+      color: #fff;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+    }
+    .social-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+      filter: brightness(1.07);
+    }
+    .social-btn:active {
+      transform: translateY(-1px);
+    }
+    .social-btn--spotify {
+      background-color: #1DB954;
+    }
+    .social-btn--instagram {
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    }
+    .social-btn--facebook {
+      background-color: #1877F2;
+    }
+    .social-btn__icon {
+      font-size: 1.5rem;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .social-btn__text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.3;
+    }
+    .social-btn__label {
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+    }
+    .social-btn__handle {
+      font-family: 'Lato', sans-serif;
+      font-size: 0.82rem;
+      opacity: 0.88;
+    }
+
+    /* Info box */
+    .info-box {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 2px 10px rgba(44, 24, 16, 0.08);
+      margin-top: 0.5rem;
+    }
+    .info-box-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.95rem;
+      color: var(--brown);
+      padding: 0.4rem 0;
+    }
+    .info-box-item:not(:last-child) {
+      border-bottom: 1px solid #f0e4d8;
+    }
+    .info-box-item .info-icon {
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    /* Quote section */
+    .contact-quote {
+      background-color: var(--dark-brown);
+      color: var(--cream);
+      text-align: center;
+      padding: 5rem 1.5rem;
+    }
+    .contact-quote blockquote {
+      margin: 0 auto;
+      max-width: 640px;
+    }
+    .contact-quote blockquote p {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-style: italic;
+      line-height: 1.5;
+      margin: 0 0 1.25rem;
+      color: var(--cream);
+    }
+    .contact-quote blockquote footer {
+      font-family: 'Lato', sans-serif;
+      font-size: 1rem;
+      font-weight: 300;
+      opacity: 0.7;
+      letter-spacing: 0.05em;
+    }
+
+    /* Fade-in animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 820px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+      .contact-right {
+        order: -1;
+      }
+    }
+    @media (max-width: 480px) {
+      .form-card {
+        padding: 1.75rem 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════ NAVIGATION ═══════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Micha Schneider</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Startseite</a></li>
+        <li><a href="musik.html" class="nav-link">Musik</a></li>
+        <li><a href="ueber-mich.html" class="nav-link">Über mich</a></li>
+        <li><a href="kontakt.html" class="nav-link active">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════ MAIN ═══════════════════════════════════ -->
+  <main>
+
+    <!-- SECTION 1: Page Header -->
+    <section class="page-header">
+      <h1>Sag Hallo</h1>
+      <p class="tagline">Ich antworte. Meistens. Wenn ich meinen Schlüssel gefunden habe.</p>
+    </section>
+
+    <!-- SECTION 2: Two-column contact layout -->
+    <section class="contact-section">
+      <div class="contact-grid">
+
+        <!-- LEFT: Contact Form -->
+        <div class="form-card fade-in">
+          <h2>Schreib mir</h2>
+          <p>Egal ob du über Musik reden möchtest, Fragen hast oder einfach Hallo sagen willst – ich freue mich über jede Nachricht.</p>
+
+          <form action="#" method="POST" novalidate>
+
+            <div class="form-group">
+              <label for="name">Dein Name *</label>
+              <input
+                type="text"
+                name="name"
+                id="name"
+                required
+                placeholder="Wie heißt du?"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Deine E-Mail *</label>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                required
+                placeholder="deine@email.de"
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="betreff">Betreff</label>
+              <select name="betreff" id="betreff">
+                <option value="" disabled selected>Worum geht es?</option>
+                <option value="musik">Musik &amp; Kooperationen</option>
+                <option value="presse">Presse &amp; Interviews</option>
+                <option value="hallo">Einfach Hallo sagen</option>
+                <option value="nuesse">Ich hab auch gesalzene Nüsse</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="nachricht">Deine Nachricht *</label>
+              <textarea
+                name="nachricht"
+                id="nachricht"
+                rows="6"
+                required
+                placeholder="Was liegt dir auf dem Herzen?"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Abschicken →</button>
+
+            <p class="form-note-small">* Pflichtfelder. Deine Daten werden nur zur Beantwortung deiner Nachricht verwendet.</p>
+
+            <div class="form-note-inactive">
+              <span class="note-icon">📬</span>
+              <span><strong>Hinweis:</strong> Das Formular ist noch nicht aktiv. Bis dahin erreichst du mich über die sozialen Netzwerke unten.</span>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- RIGHT: Social media + quick info -->
+        <div class="contact-right fade-in">
+          <h3>Oder direkt:</h3>
+
+          <a
+            href="https://open.spotify.com/intl-de/artist/2UbPof0MsP0etmqKWCcDwV"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn social-btn--spotify"
+            aria-label="Micha Schneider auf Spotify"
+          >
+            <span class="social-btn__icon">🎵</span>
+            <span class="social-btn__text">
+              <span class="social-btn__label">Spotify</span>
+              <span class="social-btn__handle">Micha Schneider auf Spotify</span>
+            </span>
+          </a>
+
+          <a
+            href="https://instagram.com/micha_schneider1968/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn social-btn--instagram"
+            aria-label="Micha Schneider auf Instagram"
+          >
+            <span class="social-btn__icon">📸</span>
+            <span class="social-btn__text">
+              <span class="social-btn__label">Instagram</span>
+              <span class="social-btn__handle">@micha_schneider1968</span>
+            </span>
+          </a>
+
+          <a
+            href="https://facebook.com/michael.schneider.5667/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-btn social-btn--facebook"
+            aria-label="Michael Schneider auf Facebook"
+          >
+            <span class="social-btn__icon">👤</span>
+            <span class="social-btn__text">
+              <span class="social-btn__label">Facebook</span>
+              <span class="social-btn__handle">Michael Schneider</span>
+            </span>
+          </a>
+
+          <div class="info-box">
+            <div class="info-box-item">
+              <span class="info-icon">📍</span>
+              <span>Aus der Eifel. Für die Welt.</span>
+            </div>
+            <div class="info-box-item">
+              <span class="info-icon">🎵</span>
+              <span>Neue Musik 2026</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 3: Quote -->
+    <section class="contact-quote">
+      <blockquote>
+        <p>„Du bist willkommen. Ich bin hier."</p>
+        <footer>— Micha</footer>
+      </blockquote>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <div class="footer-top">
+        <p class="footer-name">Micha Schneider</p>
+        <p class="footer-motto">From a story comes a thought. From a thought comes a song.</p>
+      </div>
+
+      <div class="footer-social">
+        <a
+          href="https://open.spotify.com/intl-de/artist/2UbPof0MsP0etmqKWCcDwV"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-link"
+          aria-label="Spotify"
+        >🎵</a>
+        <a
+          href="https://instagram.com/micha_schneider1968/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-link"
+          aria-label="Instagram"
+        >📸</a>
+        <a
+          href="https://facebook.com/michael.schneider.5667/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-link"
+          aria-label="Facebook"
+        >👤</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Micha Schneider – Alle Rechte vorbehalten</p>
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="impressum.html">Impressum</a>
+          <a href="#">Datenschutz</a>
+        </nav>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════ JAVASCRIPT ═══════════════════════════════════ -->
+  <script>
+    // ── Hamburger toggle ──
+    const hamburger = document.getElementById('hamburger');
+    const navMenu   = document.getElementById('nav-menu');
+
+    hamburger.addEventListener('click', function () {
+      const isOpen = navMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen.toString());
+    });
+
+    // Close menu when a link is clicked (mobile UX)
+    navMenu.querySelectorAll('.nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ── Sticky nav shadow ──
+    const navbar = document.getElementById('navbar');
+
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 10) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    }, { passive: true });
+
+    // ── Fade-in with IntersectionObserver ──
+    const fadeEls = document.querySelectorAll('.fade-in');
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      fadeEls.forEach(function (el) {
+        observer.observe(el);
+      });
+    } else {
+      // Fallback for older browsers
+      fadeEls.forEach(function (el) {
+        el.classList.add('visible');
+      });
+    }
+
+    // ── Active nav link (highlight current page) ──
+    (function () {
+      var currentPath = window.location.pathname.split('/').pop() || 'index.html';
+      document.querySelectorAll('.nav-link').forEach(function (link) {
+        var linkPath = link.getAttribute('href').split('/').pop();
+        if (linkPath === currentPath) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>

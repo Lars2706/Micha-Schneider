@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Micha Schneider – Musiker</title>
+
+  <!-- Google Fonts preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Lato:wght@300;400;700&display=swap" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Hauptnavigation">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo" aria-label="Micha Schneider – Startseite">
+        Micha Schneider
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="active" aria-current="page">Startseite</a></li>
+        <li><a href="musik.html">Musik</a></li>
+        <li><a href="ueber-micha.html">Über mich</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+
+      <!-- Hamburger button (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile Navigation">
+      <a href="index.html" aria-current="page">Startseite</a>
+      <a href="musik.html">Musik</a>
+      <a href="ueber-micha.html">Über mich</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="hero" aria-label="Herzlich willkommen">
+    <div class="hero-content">
+
+      <!-- Foto: Wenn "papa bild.jpg" vorhanden ist, wird es angezeigt.
+           Andernfalls zeigt der Browser das Platzhalter-Div darunter. -->
+      <img
+        src="papa bild.jpg"
+        alt="Micha Schneider"
+        class="hero-photo"
+        onerror="this.style.display='none'; document.getElementById('hero-placeholder').style.display='flex';"
+      />
+
+      <!-- Platzhalter-Kreis (wird ausgeblendet, wenn das echte Bild lädt) -->
+      <div class="photo-placeholder" id="hero-placeholder" aria-hidden="true" style="display: none;">
+        MS
+      </div>
+
+      <h1>Micha Schneider</h1>
+      <p class="tagline">From a story comes a thought. From a thought comes a song.</p>
+
+      <div class="hero-buttons">
+        <a href="musik.html" class="btn btn-primary btn-large">
+          Musik hören &rarr;
+        </a>
+        <a href="ueber-micha.html" class="btn btn-secondary btn-large">
+          Meine Geschichte &rarr;
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       NEUESTE MUSIK SECTION
+       ============================================================ -->
+  <section class="musik-section" id="neue-musik" aria-labelledby="neue-musik-titel">
+    <div class="container">
+
+      <h2 class="section-title fade-in" id="neue-musik-titel">Neue Musik</h2>
+      <p class="section-subtitle fade-in fade-in-delay-1">
+        Ehrliche Geschichten. Echte Gefühle. Mit einem Soundtrack.
+      </p>
+
+      <!-- Album Card -->
+      <div class="album-grid fade-in fade-in-delay-2">
+        <article class="album-card" aria-label="Album: Natalie">
+
+          <!-- Album-Cover Platzhalter -->
+          <div class="album-cover-placeholder" aria-hidden="true">
+            <span class="album-cover-text">NATALIE</span>
+            <span class="album-cover-icon">&#9835;</span>
+          </div>
+
+          <div class="album-info">
+            <span class="album-year">2026</span>
+            <h3 class="album-title">Natalie &ndash; Mein erstes Album.</h3>
+            <p class="album-description">
+              Zwölf Lieder. Zwölf Momente aus einem Leben voller Umwege, Zufälle und
+              kleiner Wunder. &bdquo;Natalie&ldquo; ist kein Konzeptalbum &ndash; es ist ein Tagebuch
+              mit Melodie. Entstanden in der Eifel, mit KI als Mitkomponist und mit
+              dem Herzen als einzigem Filter.
+            </p>
+            <div class="musik-cta">
+              <a
+                href="https://open.spotify.com/intl-de/artist/2UbPof0MsP0etmqKWCcDwV"
+                class="btn btn-spotify"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Micha Schneider auf Spotify anhören (öffnet neues Fenster)"
+              >
+                &#9835; Auf Spotify anhören
+              </a>
+              <a href="musik.html" class="btn btn-secondary">Alle Songs &rarr;</a>
+            </div>
+          </div>
+
+        </article>
+      </div>
+
+      <!-- Spotify Embed -->
+      <div class="spotify-embed-wrapper fade-in fade-in-delay-3">
+        <iframe
+          src="https://open.spotify.com/embed/artist/2UbPof0MsP0etmqKWCcDwV"
+          width="100%"
+          height="352"
+          style="border-radius: 12px;"
+          frameborder="0"
+          allowfullscreen
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy"
+          title="Micha Schneider auf Spotify"
+        ></iframe>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       KURZE BIO SECTION
+       ============================================================ -->
+  <section class="bio-section" id="wer-ist-micha" aria-labelledby="bio-titel">
+    <div class="container">
+      <div class="bio-inner">
+
+        <!-- Foto-Spalte -->
+        <div class="bio-photo-col fade-in">
+          <div class="photo-placeholder small" aria-hidden="true">MS</div>
+        </div>
+
+        <!-- Text-Spalte -->
+        <div class="bio-text-col">
+          <h2 class="section-title fade-in" id="bio-titel">Wer ist Micha?</h2>
+          <p class="bio-text fade-in fade-in-delay-1">
+            Ein Heilerziehungspfleger aus der Eifel, der seine Lebensgeschichten in
+            Musik verwandelt. Mit KI als Instrument, Ehrlichkeit als Kompass und einem
+            Hang zu gesalzenen N&uuml;ssen. Fr&uuml;her Konditor, Soldat und Karikaturist &ndash;
+            heute Geschichtenerzähler mit Soundtrack.
+          </p>
+          <a href="ueber-micha.html" class="btn btn-primary fade-in fade-in-delay-2">
+            Mehr &uuml;ber mich &rarr;
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ZITAT SECTION
+       ============================================================ -->
+  <section class="quote-section" id="zitat" aria-label="Zitat von Micha Schneider">
+    <div class="quote-inner fade-in">
+      <span class="quote-marks" aria-hidden="true">&ldquo;</span>
+      <blockquote>
+        <p class="quote-text">
+          Ich schreibe, weil ich den Humor brauche wie andere den ersten Kaffee am Morgen.
+        </p>
+        <footer class="quote-attribution">
+          &mdash; Micha Schneider
+        </footer>
+      </blockquote>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SOCIAL MEDIA LEISTE
+       ============================================================ -->
+  <section class="social-section" id="social-media" aria-label="Micha auf Social Media folgen">
+    <div class="container">
+
+      <h2 class="section-title centered fade-in">Folge Micha</h2>
+      <p class="section-subtitle centered fade-in fade-in-delay-1">
+        Musik, Geschichten und ein paar gesalzene N&uuml;sse &ndash; auf allen Kan&auml;len.
+      </p>
+
+      <div class="social-buttons-row fade-in fade-in-delay-2">
+
+        <!-- Spotify -->
+        <a
+          href="https://open.spotify.com/intl-de/artist/2UbPof0MsP0etmqKWCcDwV"
+          class="social-btn social-btn-spotify"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Micha Schneider auf Spotify (öffnet neues Fenster)"
+        >
+          <span aria-hidden="true">&#9835;</span>
+          Spotify
+        </a>
+
+        <!-- Instagram -->
+        <a
+          href="https://instagram.com/micha_schneider1968/"
+          class="social-btn social-btn-instagram"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Micha Schneider auf Instagram (öffnet neues Fenster)"
+        >
+          <span aria-hidden="true">&#128247;</span>
+          Instagram
+        </a>
+
+        <!-- Facebook -->
+        <a
+          href="https://facebook.com/michael.schneider.5667/"
+          class="social-btn social-btn-facebook"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Micha Schneider auf Facebook (öffnet neues Fenster)"
+        >
+          <span aria-hidden="true">&#128100;</span>
+          Facebook
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+
+      <!-- Marke / Motto -->
+      <div class="footer-brand">
+        <div class="footer-logo">Micha Schneider</div>
+        <p class="footer-motto">
+          From a story comes a thought.<br />
+          From a thought comes a song.
+        </p>
+      </div>
+
+      <!-- Social Icons -->
+      <div class="footer-social">
+        <span class="footer-social-title">Folgen</span>
+        <div class="footer-social-icons">
+          <a
+            href="https://open.spotify.com/intl-de/artist/2UbPof0MsP0etmqKWCcDwV"
+            class="footer-social-icon"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Spotify"
+            title="Spotify"
+          >&#9835;</a>
+          <a
+            href="https://instagram.com/micha_schneider1968/"
+            class="footer-social-icon"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            title="Instagram"
+          >&#128247;</a>
+          <a
+            href="https://facebook.com/michael.schneider.5667/"
+            class="footer-social-icon"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            title="Facebook"
+          >&#128100;</a>
+        </div>
+      </div>
+
+      <!-- Links -->
+      <div class="footer-links-col">
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="index.html">Startseite</a>
+          <a href="musik.html">Musik</a>
+          <a href="ueber-micha.html">&Uuml;ber mich</a>
+          <a href="kontakt.html">Kontakt</a>
+          <a href="impressum.html">Impressum</a>
+          <a href="#">Datenschutz</a>
+        </nav>
+      </div>
+
+    </div>
+
+    <!-- Copyright bar -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 Micha Schneider &ndash; Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+       ============================================================ -->
+  <script>
+    /* ----------------------------------------------------------
+       1. HAMBURGER / MOBILE MENU TOGGLE
+       ---------------------------------------------------------- */
+    (function () {
+      var hamburger = document.getElementById('hamburger');
+      var mobileNav = document.getElementById('mobile-nav');
+
+      if (!hamburger || !mobileNav) return;
+
+      hamburger.addEventListener('click', function () {
+        var isOpen = mobileNav.classList.contains('open');
+
+        if (isOpen) {
+          // Close
+          hamburger.classList.remove('open');
+          mobileNav.classList.remove('open');
+          hamburger.setAttribute('aria-expanded', 'false');
+          hamburger.setAttribute('aria-label', 'Menü öffnen');
+        } else {
+          // Open
+          hamburger.classList.add('open');
+          mobileNav.classList.add('open');
+          hamburger.setAttribute('aria-expanded', 'true');
+          hamburger.setAttribute('aria-label', 'Menü schließen');
+        }
+      });
+
+      // Close mobile nav when a link is clicked
+      var mobileLinks = mobileNav.querySelectorAll('a');
+      mobileLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          hamburger.classList.remove('open');
+          mobileNav.classList.remove('open');
+          hamburger.setAttribute('aria-expanded', 'false');
+          hamburger.setAttribute('aria-label', 'Menü öffnen');
+        });
+      });
+
+      // Close mobile nav when clicking outside
+      document.addEventListener('click', function (e) {
+        if (!hamburger.contains(e.target) && !mobileNav.contains(e.target)) {
+          hamburger.classList.remove('open');
+          mobileNav.classList.remove('open');
+          hamburger.setAttribute('aria-expanded', 'false');
+          hamburger.setAttribute('aria-label', 'Menü öffnen');
+        }
+      });
+    }());
+
+
+    /* ----------------------------------------------------------
+       2. STICKY NAV SHADOW ON SCROLL
+       ---------------------------------------------------------- */
+    (function () {
+      var navbar = document.getElementById('navbar');
+      if (!navbar) return;
+
+      var scrollThreshold = 10;
+
+      function handleNavScroll() {
+        if (window.scrollY > scrollThreshold) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      }
+
+      window.addEventListener('scroll', handleNavScroll, { passive: true });
+
+      // Run once on load in case page is already scrolled
+      handleNavScroll();
+    }());
+
+
+    /* ----------------------------------------------------------
+       3. INTERSECTION OBSERVER – FADE-IN ANIMATIONS
+       ---------------------------------------------------------- */
+    (function () {
+      // Check if IntersectionObserver is supported
+      if (!('IntersectionObserver' in window)) {
+        // Fallback: make all fade-in elements visible immediately
+        var elements = document.querySelectorAll('.fade-in');
+        elements.forEach(function (el) {
+          el.classList.add('visible');
+        });
+        return;
+      }
+
+      var fadeElements = document.querySelectorAll('.fade-in');
+
+      var observerOptions = {
+        root: null,
+        rootMargin: '0px 0px -60px 0px',
+        threshold: 0.12
+      };
+
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            // Once visible, stop observing this element
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      fadeElements.forEach(function (el) {
+        observer.observe(el);
+      });
+    }());
+
+
+    /* ----------------------------------------------------------
+       4. SMOOTH SCROLL (for anchor links, polyfill-style)
+       ---------------------------------------------------------- */
+    (function () {
+      // CSS scroll-behavior: smooth handles most cases.
+      // This JS fallback handles cases where CSS smooth scroll
+      // might not fire (e.g. very old browsers).
+      document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+        anchor.addEventListener('click', function (e) {
+          var targetId = this.getAttribute('href');
+          if (targetId === '#') return;
+
+          var targetEl = document.querySelector(targetId);
+          if (!targetEl) return;
+
+          e.preventDefault();
+
+          var navHeight = document.getElementById('navbar')
+            ? document.getElementById('navbar').offsetHeight
+            : 0;
+          var targetTop = targetEl.getBoundingClientRect().top + window.pageYOffset - navHeight - 16;
+
+          window.scrollTo({
+            top: targetTop,
+            behavior: 'smooth'
+          });
+        });
+      });
+    }());
+
+
+    /* ----------------------------------------------------------
+       5. HERO PHOTO ERROR HANDLING (in case onerror attr needs JS)
+       ---------------------------------------------------------- */
+    (function () {
+      var heroPhoto = document.querySelector('.hero-photo');
+      var heroPlaceholder = document.getElementById('hero-placeholder');
+
+      if (!heroPhoto || !heroPlaceholder) return;
+
+      // If image already failed to load before this script ran
+      if (heroPhoto.complete && heroPhoto.naturalWidth === 0) {
+        heroPhoto.style.display = 'none';
+        heroPlaceholder.style.display = 'flex';
+      }
+
+      // Listen for load success
+      heroPhoto.addEventListener('load', function () {
+        heroPhoto.style.display = 'block';
+        heroPlaceholder.style.display = 'none';
+      });
+
+      // Listen for load failure
+      heroPhoto.addEventListener('error', function () {
+        heroPhoto.style.display = 'none';
+        heroPlaceholder.style.display = 'flex';
+      });
+    }());
+  </script>
+
+</body>
+</html>
